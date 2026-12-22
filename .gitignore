@@ -1,0 +1,8 @@
+# Test binaries, profiles and coverage
+*.test
+*.out
+*.prof
+
+# Local workspaces
+go.work
+go.work.sum

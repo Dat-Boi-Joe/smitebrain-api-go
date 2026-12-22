@@ -1,0 +1,137 @@
+{
+  "god.god_18.json": {
+    "cache-control": "public, max-age=300",
+    "etag": "\"793ed40ddf33694fd8882f9f132e3751f9fe7e90d8fef1818526e900930464b5\"",
+    "ratelimit-policy": "120;w=60"
+  },
+  "item.item_2.json": {
+    "cache-control": "public, max-age=300",
+    "etag": "\"0592e16149cea760b44ea9886db638d4e1ea21588bfc6ce9ed6b6e8c144d48b5\"",
+    "ratelimit-policy": "120;w=60"
+  },
+  "items.json": {
+    "cache-control": "public, max-age=300",
+    "etag": "\"4c7b89e0e776bee9e05ac4c08f15efe624b0e30b3e2dac2b93580975a6cea50f\"",
+    "ratelimit-policy": "120;w=60, 30;w=60"
+  },
+  "names.json": {
+    "cache-control": "public, max-age=300",
+    "etag": "\"c21314e51f88d727883cd7b2dad7fac010cb7675ff18d4917ae6867d7e8c7192\"",
+    "ratelimit-policy": "120;w=60"
+  },
+  "patches.json": {
+    "cache-control": "public, max-age=300",
+    "etag": "\"03239aad9307e7c3251c1372d1245d262a0b4ccf06361e66c60d7587ce571286\"",
+    "ratelimit-policy": "120;w=60"
+  },
+  "ranks.json": {
+    "cache-control": "public, max-age=300",
+    "etag": "\"69ecaf8616630e842f971f86fc1daa09816e49872e6cbccf50a8245c914a3733\"",
+    "ratelimit-policy": "120;w=60"
+  },
+  "ranks.sr-4500.json": {
+    "cache-control": "public, max-age=300",
+    "etag": "\"183a6f5c1868b1c137ef7a0c00a37ecdc21074ead79d9a9d36f47aa58364fb14\"",
+    "ratelimit-policy": "120;w=60"
+  },
+  "recent-builds.god_18.rank-master.json": {
+    "cache-control": "public, max-age=300",
+    "etag": "\"7dd8f02ca2e9542f9d5c3ebfcec437d2e483356d13d50c13e431108d6d7879bb\"",
+    "ratelimit-policy": "120;w=60"
+  },
+  "recent-builds.rank-master.json": {
+    "cache-control": "public, max-age=300, no-transform",
+    "etag": "W/\"a681f1f2efb22aefb34efa355b704c26669e063ecb26a0dd73b2350a3b086515\"",
+    "ratelimit-policy": "120;w=60, 30;w=60"
+  },
+  "search.q-ach.json": {
+    "cache-control": "public, max-age=300",
+    "etag": "\"534ca453f70718cd85463103258cdb15f77710d099bce1597e60bd3e6296bcbf\"",
+    "ratelimit-policy": "120;w=60"
+  },
+  "search.q-blood.json": {
+    "cache-control": "public, max-age=300",
+    "etag": "\"84ff7f83b5e52a547dd38199eb18596f3a8fb6fd560df693149e3c640ab4a176\"",
+    "ratelimit-policy": "120;w=60"
+  },
+  "search.q-zzqxjvkwpy.json": {
+    "cache-control": "public, max-age=300",
+    "etag": "\"0d3727b86bf4a897c606853b1657fa30986867c6020b0a108cc8971827e51416\"",
+    "ratelimit-policy": "120;w=60"
+  },
+  "stats-aspects.rank-master.json": {
+    "cache-control": "public, max-age=300",
+    "etag": "\"717e831de1f49e3cf8d8364e51577eb986e0c3a8056e17b01046696e6537cc21\"",
+    "ratelimit-policy": "120;w=60"
+  },
+  "stats-god-details.rank-master.json": {
+    "cache-control": "public, max-age=300",
+    "etag": "\"aff649e1f6d7b342f5c915fcc2c630226794a72d84db47eb7176b60fc198a5e3\"",
+    "ratelimit-policy": "120;w=60, 30;w=60"
+  },
+  "stats-god-matchups.god_18.rank-master.json": {
+    "cache-control": "public, max-age=300",
+    "etag": "\"4651e85e1dcd00344f89b2771c11ad42d38b20dabc75f947108bdb15a8f97d53\"",
+    "ratelimit-policy": "120;w=60"
+  },
+  "stats-god-ranks.god_18.json": {
+    "cache-control": "public, max-age=300",
+    "etag": "\"877d2987960cc1ed063346131532def3ede8d72a5358de7bef5b6e2cca1198d8\"",
+    "ratelimit-policy": "120;w=60"
+  },
+  "stats-god.god_18.rank-master.json": {
+    "cache-control": "public, max-age=300",
+    "etag": "\"dfc0380e6928efb186191c555ae1b9b855a36505dc5f0f8ea977127c39ca723b\"",
+    "ratelimit-policy": "120;w=60"
+  },
+  "stats-gods.rank-master.role-jungle.window-7d.json": {
+    "cache-control": "public, max-age=86400, immutable",
+    "etag": "\"6baebbfd42db0f90dfcabaf0cf3aa225d14c5158d298f1ff692f3051e1731338\"",
+    "ratelimit-policy": "120;w=60"
+  },
+  "stats-gods.rank-obsidian.json": {
+    "cache-control": "public, max-age=300",
+    "etag": "\"f107c2c1aeb6d318f05bb05afb23a3c3a6572134b693ca68a5ff01497f191c66\"",
+    "ratelimit-policy": "120;w=60"
+  },
+  "stats-item.aspect_54.rank-master.json": {
+    "cache-control": "public, max-age=300",
+    "etag": "\"2674e6c20ba35fd068f3acc76df905fe6109c6bcf3bbeae2a62f9f8d2dad7f55\"",
+    "ratelimit-policy": "120;w=60"
+  },
+  "stats-item.item_2.rank-master.json": {
+    "cache-control": "public, max-age=300",
+    "etag": "\"a917b58a56f68d7eb7eff05dd1063634091f02cd8fb602f7912872df8f713bf2\"",
+    "ratelimit-policy": "120;w=60"
+  },
+  "stats-items.rank-master.json": {
+    "cache-control": "public, max-age=300",
+    "etag": "\"4849b2b13ca33c7e58f2c6561f0b051ad13143a0afbaf3fb024b5833053480b7\"",
+    "ratelimit-policy": "120;w=60"
+  },
+  "stats-items.rank-obsidian.components.json": {
+    "cache-control": "public, max-age=300",
+    "etag": "\"692956aff2433f8066b306c44b81bc962ab08756fbe4792114575f995629456a\"",
+    "ratelimit-policy": "120;w=60"
+  },
+  "stats-matchups.opponent-god_18-god_76-god_82.rank-master.role-mid.json": {
+    "cache-control": "public, max-age=300",
+    "etag": "\"76de78b828190de067ecdec9e1a78828910d31b4724377d5a43cbb0a1541d458\"",
+    "ratelimit-policy": "120;w=60"
+  },
+  "stats-matchups.opponent-god_18.rank-master.role-mid.json": {
+    "cache-control": "public, max-age=300",
+    "etag": "\"9768932d34290e1c10b173cf8d4a8c874fbd460ccb7fb26e04acd16e04159339\"",
+    "ratelimit-policy": "120;w=60"
+  },
+  "stats-patches.rank-master.json": {
+    "cache-control": "public, max-age=300",
+    "etag": "\"d2d8daae89056e4297eca52121d7001d4eab9b6bc33abe3d6cb96bf5d2c70d4e\"",
+    "ratelimit-policy": "120;w=60"
+  },
+  "stats-ranks.json": {
+    "cache-control": "public, max-age=300",
+    "etag": "\"79916fc5b31ae309d9eaff3f35d7dcf99748e742f5ae586fe22187750f218290\"",
+    "ratelimit-policy": "120;w=60"
+  }
+}
