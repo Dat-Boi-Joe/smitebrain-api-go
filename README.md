@@ -17,11 +17,9 @@ beta.
 
 Needs Go 1.26 or later. The module path is
 `github.com/Dat-Boi-Joe/smitebrain-api-go` and the package name is `smitebrain`.
-No version has been released yet. To use a local copy of this directory:
 
 ```sh
-go mod edit -replace github.com/Dat-Boi-Joe/smitebrain-api-go=/path/to/smitebrain-api-go
-go mod edit -require github.com/Dat-Boi-Joe/smitebrain-api-go@v0.1.0
+go get github.com/Dat-Boi-Joe/smitebrain-api-go@latest
 ```
 
 ## Usage
@@ -222,6 +220,22 @@ SMITE game names, text and art belong to Hi-Rez Studios.
 The package follows [Semantic Versioning](https://semver.org). While it is at
 0.x, a minor version may break code. Changes are listed in
 [CHANGELOG.md](CHANGELOG.md).
+
+## Releasing
+
+For maintainers. Pushing the tag is what publishes a Go module: the module proxy
+keeps the first copy of a version it serves, so a tag cannot be moved or reused
+afterwards. Tag only a commit whose checks have passed.
+
+1. Set the version in `client.go`, and give it a dated section at the top of
+   `CHANGELOG.md`. A test checks that the two agree.
+2. Merge that to `main` and wait for its checks.
+3. Tag the merge commit and push the tag, which also creates a GitHub release:
+
+   ```sh
+   git tag -a v0.1.0 -m "v0.1.0"
+   git push origin v0.1.0
+   ```
 
 ## Licence
 
