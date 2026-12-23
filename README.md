@@ -237,6 +237,11 @@ afterwards. Tag only a commit whose checks have passed.
    git push origin v0.1.0
    ```
 
+## Contributing
+
+Contributions are welcome. See [CONTRIBUTING.md](https://github.com/Dat-Boi-Joe/smitebrain-api-go/blob/main/CONTRIBUTING.md) for
+the checks, testing approach and design rules.
+
 ## Licence
 
 Licensed under either of [Apache License, Version 2.0](LICENSE-APACHE) or
